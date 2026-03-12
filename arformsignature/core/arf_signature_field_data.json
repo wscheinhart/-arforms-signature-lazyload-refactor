@@ -1,0 +1,23 @@
+{
+    "field_data": {
+        "signature": {
+            "required": "0",
+            "required_indicator": "*",
+            "name": "Signature",
+            "blank": "This field cannot be blank.",
+            "description": "",
+            "classes": "arf_1",
+            "inner_class": "arf_1col",
+            "css_outer_wrapper": "",
+            "css_label": "",
+            "css_input_element": "",
+            "css_description": "",
+            "css_add_icon": "",
+            "image_height" : "150",
+            "image_width" : "300",
+            "type": "signature",
+            "key" : "{arf_unique_key}",
+            "class_selector" : ""
+        }
+    }
+}

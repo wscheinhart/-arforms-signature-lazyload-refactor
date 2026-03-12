@@ -1,0 +1,52 @@
+.arf_dig_sig_float_left{
+	float:left;
+}
+
+.arf_dig_display_block{
+	display: block;
+}
+
+.arf_signature_editor_img_default{
+	width:60%;
+	height: auto;
+}
+
+.arf_dig_cursor_pointer{
+	cursor: pointer;
+}
+
+.arf_signature_icon_wrapper{
+	margin-bottom: 10px;
+	width: 139px;
+}
+
+.arf_dig_sig_delete_entry_popup_wrapper{
+	position:relative !important;
+}
+
+.arf_dig_sig_delete_entry_popup_wrapper .delete_column_arrow{
+	position:absolute;
+	left: 0.5%;
+	margin-top: 15px;
+}
+
+.arf_dig_sig_delete_entry_popup_wrapper .delete_title{
+	left: -40%;margin-top: 30px;
+}
+
+.arf_dig_sig_wp_notice{
+	background-color: #f7f7f7;
+	padding: 20px;
+	color: red;
+}
+
+.arf_dig_sig_wp_notice_text{
+	margin: 0 !important;
+	font-size: 20px !important;
+}
+
+.arf_dig_sig_wp_notice_continue{
+	margin: 10px 0 !important;
+	font-size: 16px !important;
+}
+ 

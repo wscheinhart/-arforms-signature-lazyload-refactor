@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+
+<head lang="en">
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Signature Add-on For ARForms</title>
+    <meta name="description" content="ARForms has new extension which capture signature online using touch screen device, touch pads device or mouse from users. ARForms Signature is just another WordPress plugin which you can install and manage just like other WordPress plugins. Signature Add-on for ARForms will display generated signature in your form entries.">
+    <meta name="keywords" content="Signature Add-on for ARForms, Signature for ARForms, WordPress Signature addon, WordPress signature extension, Signature Extension for ARForms, ARForms Extension, ARForms Add-on">
+
+    <link rel="stylesheet" href="assets/css/lightbox.css" type="text/css">
+    <link rel="stylesheet" href="assets/style.css" type="text/css" media="screen, projection">
+
+    <script language="javascript" src="js/jquery-3.3.1.min.js"></script>
+    <script language="javascript">
+        jQuery(function($) {
+            var amountScrolled = 460;
+            $(window).scroll(function() {
+                if ($(window).scrollTop() > amountScrolled) {
+                    $('a.back-to-top').fadeIn('slow');
+                } else {
+                    $('a.back-to-top').fadeOut('slow');
+                }
+            });
+            $('a.back-to-top').click(function() {
+                $('html, body').animate({
+                    scrollTop: 0
+                }, 700);
+                return false;
+            });
+            jQuery(document).on('click', '.panel', function(event) {
+                event.preventDefault();
+                $('.panel').removeClass('active');
+                $('html,body').animate({
+                    scrollTop: 0
+                }, 'fast', 'swing');
+                var id = this.hash;
+                $('#content').fadeOut('fast', function() {
+                    $(this).html($(id).html()).fadeIn();
+                });
+                $(this).addClass('active');
+            });
+            jQuery("#menu_toggle").click(function() {
+                jQuery("body").toggleClass("nav_open");
+            });
+            jQuery("#overlay").click(function() {
+                jQuery("body").toggleClass("nav_open");
+            });
+            jQuery(document).ready(function() {
+                set_min_height();
+                jQuery(window).resize(function() {
+                    set_min_height();
+                });
+            });
+
+            function set_min_height() {
+                var minheight = jQuery(window).height();
+                jQuery(".main_wrap").css('min-height', minheight);
+            }
+            var stickyTop = 40;
+            jQuery(window).scroll(function() {
+                var windowTop = jQuery(window).scrollTop() + 20;
+                if (stickyTop < windowTop) {
+                    jQuery('#header').css('position', 'fixed');
+                    jQuery('.header').css('height', '85px');
+                    jQuery('.logo').css('height', '85px');
+                    jQuery('.logo').css("background", "url('assets/images/logo_small.png') no-repeat");
+                } else {
+                    jQuery('#header').css('position', 'relative');
+                    jQuery('.header').css('height', '100px');
+                    jQuery('.logo').css('height', '100px');
+                    jQuery('.logo').css("background", "url('assets/images/logo.png') no-repeat");
+                }
+            });
+        });
+        jQuery(document).ready(function() {
+            if (window.location.hash) {
+                var refer_to = window.location.hash;
+                jQuery('a[href="' + refer_to + '"]').trigger('click');
+            }
+        });
+    </script>
+</head>
+
+<body>
+    <div class="header" id="header"><a class="show_on_mobile" id="menu_toggle"><span class="menu_icon"></span><span class="vert_divider"></span></a>
+        <div class="logo_wrap">
+            <div class="logo"></div>
+        </div>
+    </div>
+    <div class="main_wrap" style="min-height: 346px">
+        <div class="wrap clearfix">
+            <div id="sidebar">
+                <div id="api_sections">
+                    <h5>Getting Started</h5>
+                    <ul>
+                        <li><a class="panel" href="#intro">Start</a></li>
+                        <li><a class="panel" href="#installation">Installation & Activation</a></li>
+                    </ul>
+                    <h5>Configuration</h5>
+                    <ul>
+                        <li><a class="panel" href="#configure_signature">How Signature Addon Works</a></li>
+                        
+                    </ul>
+                    <h5>Changelog</h5>
+                    <ul>
+                        <li><a class="panel" href="#changelog">Changelog</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div id="content">
+                <div id="intro">
+                    <h1>Signature Add-on For ARForms ( Version: 2.6 )</h1>
+                    <div class="card">
+                        <p><span class="icon_clock"></span><strong>Created:</strong>07/06/2021</p>
+                        <p><span class="icon_by"></span><strong>By:</strong>&nbsp;<a href="http://www.reputeinfosystems.com" target="_blank">Repute Infosystems</a> </p>
+                        <p class="bottom_margin"><span class="icon_email"></span><strong> Email: </strong><a href="mailto:info@reputeinfosystems.com">info@reputeinfosystems.com</a></p>
+                        <p>Collecting users' signatures from your customers is too easy now with Signature ADD-On Of ARForms.</p>
+                        <p class="alert alert_error">
+                            <i class="ts_icon ts_icon_info_circle"></i><strong>Note: </strong>Please meet the minimum requirement of PHP version 5.6 and WordPress version 4.5
+                        </p>
+                        <hr>
+                        <p>ARForms has new extension which capture signature online. Its compatible with touch screen device and touch pads device. Signature Add-on for ARForms is just another WordPress plugin which you can install and manage just like other WordPress plugins. You can view generated signature in your form entries along with all form fields.</p>
+                        <p>Signature ADD-On Of ARForms allows you to integrate integrate signature into your forms without the end user having to install any special browser plugins.</p>
+                        <p>Signature ADD-On Of ARForms captures signature information drawn by user and sends data to web server. And this information will be converted into a PNG image and stored on server.</p>
+                        <p>Signature ADD-On Of ARForms works on all major desktop and mobile browsers.</p>
+                        
+                        <p class="alert alert_error"><i class="ts_icon ts_icon_info_circle"></i><strong>Note: </strong>This addon requires at least <strong>version 2.7 </strong>OR Higher of ARForms and <strong>version 3.3+</strong> of Wordpress . Please make sure that your plugins are up to date before installing this extension.</p>
+
+                        <hr>
+                        <h2>Key Features:</h2>
+                        <ul class="large_bottom_margin">
+                            <li>Simple Interface</li>
+                            <li>Touch Screen Device Support</li>
+                            <li>Cross Browser Support</li>
+                            <li>No Browser Plugin</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Div Contents -->
+            <div class="nonecontent" style="display: none">
+                <div id="intro">
+                    <h1>Signature Add-on For ARForms ( Version: 2.5 )</h1>
+                    <div class="card">
+                        <p><span class="icon_clock"></span><strong>Created:</strong>07/06/2021</p>
+                        <p><span class="icon_by"></span><strong>By:</strong>&nbsp;<a href="http://www.reputeinfosystems.com" target="_blank">Repute Infosystems</a> </p>
+                        <p class="bottom_margin"><span class="icon_email"></span><strong> Email: </strong><a href="mailto:info@reputeinfosystems.com">info@reputeinfosystems.com</a></p>
+                        <p>Collecting users' signatures from your customers is too easy now with Signature ADD-On Of ARForms.</p>
+                        <p class="alert alert_error">
+                            <i class="ts_icon ts_icon_info_circle"></i><strong>Note: </strong>Please meet the minimum requirement of PHP version 5.6 and WordPress version 4.5
+                        </p>
+                        <hr>
+                        <p>ARForms has new extension which capture signature online. Its compatible with touch screen device and touch pads device. Signature Add-on for ARForms is just another WordPress plugin which you can install and manage just like other WordPress plugins. You can view generated signature in your form entries along with all form fields.</p>
+                        <p>Signature ADD-On Of ARForms allows you to integrate integrate signature into your forms without the end user having to install any special browser plugins.</p>
+                        <p>Signature ADD-On Of ARForms captures signature information drawn by user and sends data to web server. And this information will be converted into a PNG image and stored on server.</p>
+                        <p>Signature ADD-On Of ARForms works on all major desktop and mobile browsers.</p>
+                        
+                        <p class="alert alert_error"><i class="ts_icon ts_icon_info_circle"></i><strong>Note: </strong>This addon requires at least <strong>version 2.7 </strong>OR Higher of ARForms and <strong>version 3.3+</strong> of Wordpress . Please make sure that your plugins are up to date before installing this extension.</p>
+                        <hr>
+                        <div id="keyfeature">
+                        <h2>Key Features:</h2>
+                        <ul class="large_bottom_margin">
+                            <li>Simple Interface</li>
+                            <li>Touch Screen Device Support</li>
+                            <li>Cross Browser Support</li>
+                            <li>No Browser Plugin</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+                <div id="installation">
+                    <h1>Installation And Activation</h1>
+                    <div class="card">
+                        <h2>You can install plugin either of these two methods.</h2>
+                        <h3>New install via FTP </h3>
+                        <ol class="large_bottom_margin bottom_margin" type="a">
+                            <li>Download the plugin from <code>CodeCanyon</code>, and extract it. You should find a directory <strong>arformsignature</strong>.</li>
+                            <li>In your WordPress installation, upload <strong>arformsignature</strong> to <code>wp-content/plugins/</code></li>
+                            <li>Activate the <code>Signature Add-on For ARForms</code> plugin through the <code>Plugins</code> menu from WordPress admin panel.</li>
+                        </ol>
+                        <h3>New install via the WordPress Uploader </h3>
+                        <ol class="large_bottom_margin bottom_margin" type="a">
+                            <li>Download the plugin from <code>CodeCanyon</code></li>
+                            <li>Log in to your WordPress admin panel</li>
+                            <li>Go to <code>Plugins</code> -&gt; <code>Add New</code> -&gt; <code>Upload</code></li>
+                            <li>Click on choose file and browse the download package from <code>CodeCanyon</code>. When the plugin uploads successfully, click on <code>Activate Plugin</code> link.</li>
+                            <li>After activating the plugin, you will be able to see new <strong>Signature</strong> field <strong>under Advanced Form Elements</strong> list in <strong>ARForms</strong>.</li>
+                        </ol>
+                        <p class="doc_image"><a href="assets/css/img/arformsignature_addfield.png" rel="lightbox"><img src="assets/css/img/arformsignature_addfield.png" id="img_addfield" title="ARFoms Signature - Add Signature" alt="ARFoms Signature - Add Signature" /></a></p>
+                    </div>
+                </div>
+                <div id="configure_signature">
+                    <h1>How Signature Addon Works</h1>
+                    <div class="card">
+                        <p>You can add signature field to ARForms form just like other arform fields of ARForms. After addding field to form, you can change options of it like other fields. You can accept signature from users by just few clicks.</p>
+                        <p>To add Signature field to your ARForm's form, just drag the field from "Advanced Form Elements" panel and drop into your form. If you want to change height and width of signature field, click on <strong>Setting</strong> button. From here, you can adjust height, width of field. Also you will be able to set Custom CSS for this particular field like other fields from Field Editor .ARForms also allows you to add condition(s) to show or hide signature field.</p>
+                        <p>You will be able to set signature field in single column, two columns or in three columns as per your requirement.</p>
+                        <p>Also, You can change layout of signature field like other fields. Whatever changes you will do for input fields, it will be applied to digital signature field also. </p>
+                        <p>You can see all generated signature in form entries From <strong>Form Entries </strong>page. You can preview generated signature in full view by clicking on signature.</p>
+                        <p class="doc_image">
+                            <a href="assets/css/img/arformsignature_signature_field_options.png" rel="lightbox"><img src="assets/css/img/arformsignature_signature_field_options.png" id="img_field_option" title="ARFoms Signature - How Signature Addon Works" alt="ARFoms Signature -  How Signature Addon Works" /></a>
+                        </p>
+                        <p class="doc_image">
+                            <a href="assets/css/img/arformsignature_front_field.png" rel="lightbox"><img src="assets/css/img/arformsignature_front_field.png" title="ARFoms Signature - How Signature Addon Worksheet" alt="ARFoms Signature -  How Signature Addon Works" /></a>
+                        </p>
+
+                        <p class="doc_image">
+                            <a href="assets/css/img/arformsignature_entry.png" rel="lightbox"><img src="assets/css/img/arformsignature_entry.png" id="img_entry" title="ARFoms Signature - How Signature Addon Works" alt="ARFoms Signature -  How Signature Addon Works" /></a>
+                        </p>            
+                        
+                    </div>
+                </div>
+                
+                <div id="changelog">
+                    <h1>Change log</h1>
+                    <div class="card">
+                        <h2>Version 2.6</h2>
+                        <ul>
+                            <li>Minor bug fixes</li>
+                        </ul>
+                        <h2>Version 2.5</h2>
+                        <ul>
+                            <li>Updated Signature Pad Library</li>
+                            <li>Minor bug fixes</li>
+                        </ul>
+                        <h2>Version 2.4</h2>
+                        <ul>
+                            <li>Added compatibility for ARForms version 5.0</li>
+                            <li>Minor bug fixes</li>
+                        </ul>
+                        <h2>Version 2.3</h2>
+                        <ul>
+                            <li>Added compatibility for PHP version 8</li>
+                            <li>Added compatibility for WordPress version 5.6</li>
+                            <li>Minor bug fixes</li>
+                        </ul>
+                        <h2>Version 2.2</h2>
+                        <ul>
+                            <li>Minor bug fixes.</li>
+                        </ul>
+                        <h2>Version 2.1</h2>
+                        <ul>
+                            <li>Minor bug fixes.</li>
+                        </ul>
+                        <h2>Version 2.0</h2>
+                        <ul>
+                            <li>Added compatibility for ARForms version 4.0</li>
+                            <li>Minor bug fixes</li>
+                        </ul>
+                        <h2>Version 1.9</h2>
+                        <ul>
+                            <li>Minor bug fixes</li>
+                        </ul>
+                        <h2>Version 1.8</h2>
+                        <ul class="bottom_margin">
+                            <li>Minor bug fixes.</li>
+                        </ul>
+                        <h2>Version 1.7</h2>
+                        <ul class="bottom_margin">
+                            <li>Minor bug fixes.</li>
+                        </ul>
+                        <h2>Version 1.6</h2>
+                        <ul class="bottom_margin">
+                            <li>Minor bug fixes.</li>
+                        </ul>
+                        <h2>Version 1.5</h2>
+                        <ul class="bottom_margin">
+                            <li>Fixed mobile device issue with Signature</li>
+                        </ul>
+                        <h2>Version 1.4</h2>
+                        <ul class="bottom_margin">
+                            <li>Updated Library of Signturepad for smooth performance.</li>
+                            <li>Minor bug fixes.</li>
+                        </ul>
+                        <h2>Version 1.3</h2>
+                        <ul class="bottom_margin">
+                            <li>Minor bug fixes.</li>
+                        </ul>
+                        <h2>Version 1.2</h2>
+                        <ul class="bottom_margin">
+                            <li>Added compatibility with ARForms Version 3.0</li>
+                        </ul>
+                        <h2>Version 1.1</h2>
+                        <ul class="bottom_margin">
+                            <li>Changed Signature image ratio to display in PDF generated by ARForms PDF Creator Addon.</li>
+                        </ul>
+                        <h2>Version 1.0.1</h2>
+                        <ul class="bottom_margin">
+                            <li>Minor bug fixes.</li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="overlay"></div><a href="#" class="back-to-top"><i class="ts_icon ts_icon_arrow_large_up clear_white float_left small_right_margin"></i></a>
+    </div>
+    <script language="javascript" src="js/lightbox.min.js"></script>
+</body>
+
+</html>
